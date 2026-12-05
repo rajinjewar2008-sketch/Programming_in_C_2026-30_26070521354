@@ -11,7 +11,6 @@ C programs, lab practicals, course notes and sample outputs for the **Programmin
 | **Semester** | I |
 | **Batch** | 2026-30 (CSE-E) |
 | **Credits** | 4 |
-| **Course Coordinator** | Dr. Monali Gulhane |
 | **Student ID** | 26070521354 |
 
 ---
