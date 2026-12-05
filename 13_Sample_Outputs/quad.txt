@@ -1,0 +1,31 @@
+=== Exp 7: Quadratic Equation ===
+--- Test Case 1 ---
+[Input]
+3 7 9
+[Output]
+Enter coefficients a, b and c: root1 = -1.17+1.28i and root2 = -1.17-1.28i
+
+--- Test Case 2 ---
+[Input]
+8 8 6
+[Output]
+Enter coefficients a, b and c: root1 = -0.50+0.71i and root2 = -0.50-0.71i
+
+--- Test Case 3 ---
+[Input]
+1 5 6
+[Output]
+Enter coefficients a, b and c: root1 = -2.00 and root2 = -3.00
+
+--- Test Case 4 ---
+[Input]
+1 2 5
+[Output]
+Enter coefficients a, b and c: root1 = -1.00+2.00i and root2 = -1.00-2.00i
+
+--- Test Case 5 ---
+[Input]
+1 4 4
+[Output]
+Enter coefficients a, b and c: root1 = root2 = -2.00
+

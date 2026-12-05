@@ -1,0 +1,15 @@
+=== Exp 14: strcat ===
+--- Test Case 1 ---
+[Input]
+race
+car
+[Output]
+racecar
+
+--- Test Case 2 ---
+[Input]
+Code
+Tantra
+[Output]
+CodeTantra
+

@@ -1,0 +1,12 @@
+=== Exp 19: Distance Addition ===
+--- Test Case 1 ---
+[Input]
+34
+2.4
+23
+8.6
+[Output]
+Enter 1st distance 
+feet: inch: Enter 2nd distance 
+feet: inch: Sum of distances = 57'-11.0"
+

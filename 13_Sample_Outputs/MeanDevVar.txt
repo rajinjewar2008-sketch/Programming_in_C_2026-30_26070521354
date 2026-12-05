@@ -1,0 +1,19 @@
+=== Exp 10: Mean, Variance, Deviation ===
+--- Test Case 1 ---
+[Input]
+5
+12.3 34.3 45.6 21.6 66.6
+[Output]
+Enter the number of values: Enter values : Mean = 36.08
+Variance = 360.09
+Deviation = 18.98
+
+--- Test Case 2 ---
+[Input]
+3
+2.98 5.65 7.54
+[Output]
+Enter the number of values: Enter values : Mean = 5.39
+Variance = 3.50
+Deviation = 1.87
+

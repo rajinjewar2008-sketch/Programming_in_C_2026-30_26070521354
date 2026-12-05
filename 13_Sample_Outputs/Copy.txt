@@ -1,0 +1,13 @@
+=== Exp 15: strcpy ===
+--- Test Case 1 ---
+[Input]
+Hello World
+[Output]
+Hello World
+
+--- Test Case 2 ---
+[Input]
+C Programming
+[Output]
+C Programming
+

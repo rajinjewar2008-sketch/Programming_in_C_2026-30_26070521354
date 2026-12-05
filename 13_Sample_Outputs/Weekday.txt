@@ -1,0 +1,13 @@
+=== Exp 5: Weekday using switch ===
+--- Test Case 1 ---
+[Input]
+6
+[Output]
+Saturday
+
+--- Test Case 2 ---
+[Input]
+9
+[Output]
+Invalid weekday number
+

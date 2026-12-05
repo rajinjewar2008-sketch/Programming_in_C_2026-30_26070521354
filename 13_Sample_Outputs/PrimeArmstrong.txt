@@ -1,0 +1,22 @@
+=== Exp 17: Prime and Armstrong ===
+--- Test Case 1 ---
+[Input]
+153
+[Output]
+153 is not prime
+153 is Armstrong
+
+--- Test Case 2 ---
+[Input]
+7
+[Output]
+7 is prime
+7 is Armstrong
+
+--- Test Case 3 ---
+[Input]
+10
+[Output]
+10 is not prime
+10 is not Armstrong
+

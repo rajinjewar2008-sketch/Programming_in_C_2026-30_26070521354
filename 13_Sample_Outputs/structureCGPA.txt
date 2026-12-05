@@ -1,0 +1,41 @@
+=== Exp 20: CGPA using Structure ===
+--- Test Case 1 ---
+[Input]
+David kim
+40 35 45 30 38
+[Output]
+Transcript
+Name: David kim
+CGPA: 1.88
+Class: Fail
+
+--- Test Case 2 ---
+[Input]
+catherine jones
+60 55 50 58 52
+[Output]
+Transcript
+Name: catherine jones
+CGPA: 2.75
+Class: Third Class
+
+--- Test Case 3 ---
+[Input]
+Alice Smith
+85 78 92 88 80
+[Output]
+Transcript
+Name: Alice Smith
+CGPA: 4.23
+Class: Second Class
+
+--- Test Case 4 ---
+[Input]
+Farhan Malik
+98 95 99 97 96
+[Output]
+Transcript
+Name: Farhan Malik
+CGPA: 4.85
+Class: First Class
+

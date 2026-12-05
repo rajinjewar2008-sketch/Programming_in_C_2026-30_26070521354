@@ -1,0 +1,25 @@
+=== Exp 9: Sum of digits ===
+--- Test Case 1 ---
+[Input]
+10564
+[Output]
+16
+
+--- Test Case 2 ---
+[Input]
+12345
+[Output]
+15
+
+--- Test Case 3 ---
+[Input]
+555555
+[Output]
+Invalid input
+
+--- Test Case 4 ---
+[Input]
+1001
+[Output]
+Invalid input
+

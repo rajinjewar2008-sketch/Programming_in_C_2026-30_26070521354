@@ -1,0 +1,30 @@
+=== Exp 13: Lower Triangular Matrix ===
+--- Test Case 1 ---
+[Input]
+3 3
+2 0 0
+1 2 0
+4 1 2
+[Output]
+Enter no of rows, columns: Enter elements of matrix:
+Lower triangular matrix
+
+--- Test Case 2 ---
+[Input]
+3 3
+0 0 2
+4 5 0
+2 5 0
+[Output]
+Enter no of rows, columns: Enter elements of matrix:
+Not a lower triangular matrix
+
+--- Test Case 3 ---
+[Input]
+2 3
+1 2 3
+4 5 6
+[Output]
+Enter no of rows, columns: Enter elements of matrix:
+Matrix must be square matrix
+

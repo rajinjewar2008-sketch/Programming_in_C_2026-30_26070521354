@@ -1,0 +1,19 @@
+=== Exp 8: Days in Month ===
+--- Test Case 1 ---
+[Input]
+9
+[Output]
+Enter month number: 30 days
+
+--- Test Case 2 ---
+[Input]
+2
+[Output]
+Enter month number: 28 or 29 days
+
+--- Test Case 3 ---
+[Input]
+13
+[Output]
+Enter month number: Invalid month number
+

@@ -1,0 +1,33 @@
+=== Exp 23: Sort strings by length ===
+--- Test Case 1 ---
+[Input]
+5
+radha
+krishna
+arjuna
+bheeshma
+aswathama
+[Output]
+radha
+arjuna
+krishna
+bheeshma
+aswathama
+
+--- Test Case 2 ---
+[Input]
+6
+test
+cases
+show
+allow
+random
+partial
+[Output]
+test
+show
+cases
+allow
+random
+partial
+

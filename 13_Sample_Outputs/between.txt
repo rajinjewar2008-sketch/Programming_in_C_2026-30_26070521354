@@ -1,0 +1,17 @@
+=== Exp 6: Number between x and y ===
+--- Test Case 1 ---
+[Input]
+8
+100
+16
+[Output]
+lower bound(x): upper bound(y): number to check: 16 is in between 8 and 100
+
+--- Test Case 2 ---
+[Input]
+1
+15
+30
+[Output]
+lower bound(x): upper bound(y): number to check: 30 is not in between 1 and 15
+

@@ -1,0 +1,17 @@
+=== Exp 11: Array sum of positives/negatives ===
+--- Test Case 1 ---
+[Input]
+5
+7 6 5 4 3
+[Output]
+25
+0
+
+--- Test Case 2 ---
+[Input]
+5
+1 -2 3 -4 5
+[Output]
+9
+-6
+

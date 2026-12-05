@@ -1,0 +1,17 @@
+=== Exp 4: Greatest of Three Numbers ===
+--- Test Case 1 ---
+[Input]
+8
+9
+90
+[Output]
+num1: num2: num3: Greatest number: 90
+
+--- Test Case 2 ---
+[Input]
+5
+45
+6
+[Output]
+num1: num2: num3: Greatest number: 45
+

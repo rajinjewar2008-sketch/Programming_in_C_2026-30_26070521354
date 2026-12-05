@@ -1,0 +1,17 @@
+=== Exp 22: Union Variables ===
+--- Test Case 1 ---
+[Input]
+8
+8.9
+[Output]
+8
+8.9
+
+--- Test Case 2 ---
+[Input]
+89.3
+8
+[Output]
+89
+8.0
+

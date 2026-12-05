@@ -1,0 +1,22 @@
+=== Exp 16: strcmp ===
+--- Test Case 1 ---
+[Input]
+Hello
+World
+[Output]
+Hello is less than World
+
+--- Test Case 2 ---
+[Input]
+Apple
+Apple
+[Output]
+equal
+
+--- Test Case 3 ---
+[Input]
+Video
+Call
+[Output]
+Video is greater than Call
+

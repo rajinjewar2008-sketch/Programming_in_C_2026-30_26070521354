@@ -1,0 +1,23 @@
+=== Exp 1: Arithmetic Operations ===
+--- Test Case 1 ---
+[Input]
+9
+8
+[Output]
+17
+1
+72
+1
+1
+
+--- Test Case 2 ---
+[Input]
+1000
+2
+[Output]
+1002
+998
+2000
+500
+0
+

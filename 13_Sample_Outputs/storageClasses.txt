@@ -1,0 +1,10 @@
+=== Storage Classes demo ===
+--- Test Case 1 ---
+[Input]
+(no input)
+[Output]
+Call 1: auto = 1, static = 1
+Call 2: auto = 1, static = 2
+Call 3: auto = 1, static = 3
+globalCounter = 100
+

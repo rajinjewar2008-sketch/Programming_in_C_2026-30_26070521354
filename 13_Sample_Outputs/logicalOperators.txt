@@ -1,0 +1,25 @@
+=== Exp 2: Logical Operators ===
+--- Test Case 1 ---
+[Input]
+15 6
+[Output]
+Enter numbers: Both are positive
+15,6 != 5
+15 > 10
+
+--- Test Case 2 ---
+[Input]
+5 10
+[Output]
+Enter numbers: Both are positive
+5 or 10 = 5
+5 <= 10
+
+--- Test Case 3 ---
+[Input]
+-5 -10
+[Output]
+Enter numbers: Both are not positive
+-5,-10 != 5
+-5 <= 10
+
