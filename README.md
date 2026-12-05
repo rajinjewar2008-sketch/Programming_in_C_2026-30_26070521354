@@ -16,45 +16,43 @@ C programs, lab practicals, course notes and sample outputs for the **Programmin
 
 ---
 
-## What is in this repository?
+## About this repository
 
 This repository contains 24 lab programs written in C, organised topic by topic. Each folder holds the source code (`.c` files) for one topic. The `13_Sample_Outputs` folder shows what every program prints for the test inputs.
 
+## What we learn from this course
+
+By working through these programs, a student learns to:
+
+- **Write and structure a C program**: use `main()`, variables, data types, `printf()` and `scanf()` for input and output.
+- **Use operators correctly**: arithmetic, relational and logical operators, and the ternary operator for short decisions.
+- **Make decisions in code**: use `if-else`, nested conditions and `switch-case` to control what a program does.
+- **Repeat tasks with loops**: use `while` and `for` loops, for example to break a number into its digits.
+- **Store and process data in arrays**: one-dimensional arrays and matrices, including sums, averages, transposes and special matrix checks.
+- **Work with strings**: read text, and use built-in functions such as `strcat()`, `strcpy()` and `strcmp()`.
+- **Break a problem into functions**: write reusable functions, pass values to them and use recursion.
+- **Use pointers**: pass variables by address, return more than one result from a function, and manage memory with `malloc()` and `free()`.
+- **Understand storage classes**: how `auto`, `static`, `extern` and `register` change a variable's lifetime and visibility.
+- **Create your own data types**: group related data with structures, share memory with unions, and name constants with enums.
+- **Solve problems step by step**: read a problem statement, plan the logic, write the code, and check it against test cases.
+
 ## Folder guide
 
-| Folder | What it contains | Programs |
-|---|---|---|
-| `01_Basic_Programs` | Introductory C programs | Arithmetic operations (+, -, *, /, %) |
-| `02_Operators` | Arithmetic, logical and relational operators | Logical operators, relational operators, greatest of three numbers (ternary operator) |
-| `03_Branching_Statements` | Decision making with if-else and switch | Weekday name, number between two values, roots of a quadratic equation, days in a month |
-| `04_Looping_Statements` | Programs using loops | Sum of digits of a five-digit number |
-| `05_Arrays_and_Matrices` | Arrays and 2D arrays | Mean, variance and deviation; sum of positives and negatives; matrix transpose; lower triangular matrix check |
-| `06_Strings` | String handling | `strcat()`, `strcpy()`, `strcmp()` |
-| `07_Functions` | Functions and recursion | Prime and Armstrong number check, Fibonacci series using recursion |
-| `08_Pointers` | Pointers and dynamic memory | Sort strings by length, area and circumference of a circle using pointers |
-| `09_Storage_Classes` | Storage classes | `auto`, `static`, `extern` and `register` demo |
-| `10_Practical_Programs` | Lab programs on structures and unions | Distance addition, CGPA calculation, union demo, enum with union |
-| `11_Course_Materials` | Course notes | Lab record PDF |
-| `12_Viva_Questions` | Viva preparation | 35 viva questions with answers |
-| `13_Sample_Outputs` | Test inputs and outputs | One text file for each program |
-
-## How to run a program
-
-You need a C compiler such as **GCC** (or an online compiler like [onlinegdb.com](https://www.onlinegdb.com/online_c_compiler)).
-
-1. Download the `.c` file you want, or the whole repository (**Code > Download ZIP**).
-2. Open a terminal in the folder containing the file.
-3. Compile it:
-   ```
-   gcc arithmeticOperations.c -o arithmeticOperations -lm
-   ```
-   The `-lm` part is needed only for programs that use `math.h` (such as `quad.c`, `MeanDevVar.c` and `PrimeArmstrong.c`).
-4. Run it:
-   ```
-   ./arithmeticOperations
-   ```
-   On Windows, use `arithmeticOperations.exe` instead.
-5. Type the input when the program asks for it.
+| Folder | What it contains | Programs | Concept learned |
+|---|---|---|---|
+| `01_Basic_Programs` | Introductory C programs | Arithmetic operations | Input, output, basic calculations |
+| `02_Operators` | Operators in C | Logical operators, relational operators, greatest of three numbers | Comparing values, combining conditions, ternary operator |
+| `03_Branching_Statements` | Decision making | Weekday name, number between two values, quadratic equation roots, days in a month | `if-else`, `switch-case` |
+| `04_Looping_Statements` | Loops | Sum of digits of a five-digit number | `while` loop, digit extraction |
+| `05_Arrays_and_Matrices` | Arrays and 2D arrays | Mean, variance and deviation; sum of positives and negatives; transpose; lower triangular matrix | Storing many values, row and column handling |
+| `06_Strings` | String handling | `strcat()`, `strcpy()`, `strcmp()` | Joining, copying and comparing text |
+| `07_Functions` | Functions and recursion | Prime and Armstrong check, Fibonacci series | Reusable code, recursion, `math.h` |
+| `08_Pointers` | Pointers | Sort strings by length, area and circumference of a circle | Addresses, pointer arguments, dynamic memory |
+| `09_Storage_Classes` | Storage classes | `auto`, `static`, `extern`, `register` demo | Variable lifetime and scope |
+| `10_Practical_Programs` | Structures and unions | Distance addition, CGPA calculation, union demo, enum with union | User-defined data types |
+| `11_Course_Materials` | Course notes | Lab record PDF | Reference material |
+| `12_Viva_Questions` | Viva preparation | 35 questions with answers | Revising key concepts |
+| `13_Sample_Outputs` | Test inputs and outputs | One text file for each program | Checking your results |
 
 ## Example
 
@@ -85,5 +83,5 @@ Fundamentals, operators, branching, loops, arrays, matrices, strings, functions,
 
 ## Notes
 
-- All programs were compiled and tested with GCC, and the results match the lab record.
+- All programs were tested, and the results match the lab record.
 - Materials are intended for educational use only.
